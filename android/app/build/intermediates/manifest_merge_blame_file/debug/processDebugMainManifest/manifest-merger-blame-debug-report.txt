@@ -42,7 +42,7 @@
 22-->[androidx.core:core:1.9.0] /home/shravan/.gradle/caches/9.4.1/transforms/7241f257c8a6819728a3f1dfe976f7ce/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
 23
 24    <application
-24-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:11:5-25:19
+24-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:11:5-26:19
 25        android:allowBackup="true"
 25-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:12:9-35
 26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
@@ -54,48 +54,50 @@
 29-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:13:9-41
 30        android:networkSecurityConfig="@xml/network_security_config"
 30-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:15:9-69
-31        android:testOnly="true"
-32        android:theme="@style/Theme.FileTP" >
-32-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:14:9-44
-33        <activity
-33-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:17:9-24:20
-34            android:name="com.filetp.client.MainActivity"
-34-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:18:13-41
-35            android:exported="true" >
-35-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:19:13-36
-36            <intent-filter>
-36-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:20:13-23:29
-37                <action android:name="android.intent.action.MAIN" />
-37-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:21:17-69
-37-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:21:25-66
-38
-39                <category android:name="android.intent.category.LAUNCHER" />
-39-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:17-77
-39-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:27-74
-40            </intent-filter>
-41        </activity>
-42
-43        <provider
-43-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-44            android:name="androidx.startup.InitializationProvider"
-44-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
-45            android:authorities="com.filetp.client.androidx-startup"
-45-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
-46            android:exported="false" >
-46-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
-47            <meta-data
-47-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
-48                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-48-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
-49                android:value="androidx.startup" />
-49-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
-50            <meta-data
-50-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/shravan/.gradle/caches/9.4.1/transforms/c10ac40773446cf1dfb21c8c61c7c71b/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
-51                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-51-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/shravan/.gradle/caches/9.4.1/transforms/c10ac40773446cf1dfb21c8c61c7c71b/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
-52                android:value="androidx.startup" />
-52-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/shravan/.gradle/caches/9.4.1/transforms/c10ac40773446cf1dfb21c8c61c7c71b/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
-53        </provider>
-54    </application>
-55
-56</manifest>
+31        android:requestLegacyExternalStorage="true"
+31-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:16:9-52
+32        android:testOnly="true"
+33        android:theme="@style/Theme.FileTP" >
+33-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:14:9-44
+34        <activity
+34-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:18:9-25:20
+35            android:name="com.filetp.client.MainActivity"
+35-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:19:13-41
+36            android:exported="true" >
+36-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:20:13-36
+37            <intent-filter>
+37-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:21:13-24:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:17-69
+38-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:23:17-77
+40-->/home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:23:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <provider
+44-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+45            android:name="androidx.startup.InitializationProvider"
+45-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+46            android:authorities="com.filetp.client.androidx-startup"
+46-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+47            android:exported="false" >
+47-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+48            <meta-data
+48-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+49                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+49-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+50                android:value="androidx.startup" />
+50-->[androidx.emoji2:emoji2:1.2.0] /home/shravan/.gradle/caches/9.4.1/transforms/9ba3f3f78bc75eb84e4e9a4984d4641c/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+51            <meta-data
+51-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/shravan/.gradle/caches/9.4.1/transforms/c10ac40773446cf1dfb21c8c61c7c71b/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+52                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+52-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/shravan/.gradle/caches/9.4.1/transforms/c10ac40773446cf1dfb21c8c61c7c71b/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+53                android:value="androidx.startup" />
+53-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/shravan/.gradle/caches/9.4.1/transforms/c10ac40773446cf1dfb21c8c61c7c71b/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+54        </provider>
+55    </application>
+56
+57</manifest>

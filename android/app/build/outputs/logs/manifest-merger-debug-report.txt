@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-27:12
-INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-27:12
-INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-27:12
-INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-27:12
+ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:2:1-28:12
 MERGED from [com.google.android.material:material:1.9.0] /home/shravan/.gradle/caches/9.4.1/transforms/7b07f887f389cbdfa83f4456d3df109c/transformed/material-1.9.0/AndroidManifest.xml:17:1-26:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/shravan/.gradle/caches/9.4.1/transforms/0d6ecc6b77f5d9f976d3a16c2abb7996/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/shravan/.gradle/caches/9.4.1/transforms/b1504ec4969f6bfd04b35d75f6c3b6d5/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
@@ -77,8 +77,8 @@ ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/Android
 	android:name
 		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:9:22-73
 application
-ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:11:5-25:19
-INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:11:5-25:19
+ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:11:5-26:19
+INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:11:5-26:19
 MERGED from [com.google.android.material:material:1.9.0] /home/shravan/.gradle/caches/9.4.1/transforms/7b07f887f389cbdfa83f4456d3df109c/transformed/material-1.9.0/AndroidManifest.xml:24:5-20
 MERGED from [com.google.android.material:material:1.9.0] /home/shravan/.gradle/caches/9.4.1/transforms/7b07f887f389cbdfa83f4456d3df109c/transformed/material-1.9.0/AndroidManifest.xml:24:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/shravan/.gradle/caches/9.4.1/transforms/b1504ec4969f6bfd04b35d75f6c3b6d5/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
@@ -95,6 +95,8 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/shrav
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/shravan/.gradle/caches/9.4.1/transforms/933678d58fd489db33712c3b10fcebd6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 	android:extractNativeLibs
 		INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml
+	android:requestLegacyExternalStorage
+		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:16:9-52
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.9.0] /home/shravan/.gradle/caches/9.4.1/transforms/7241f257c8a6819728a3f1dfe976f7ce/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
 	android:label
@@ -106,21 +108,21 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/shrav
 	android:networkSecurityConfig
 		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:15:9-69
 activity#com.filetp.client.MainActivity
-ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:17:9-24:20
+ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:18:9-25:20
 	android:exported
-		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:19:13-36
+		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:20:13-36
 	android:name
-		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:18:13-41
+		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:19:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:20:13-23:29
+ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:21:13-24:29
 action#android.intent.action.MAIN
-ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:21:17-69
+ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:17-69
 	android:name
-		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:21:25-66
+		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:17-77
+ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:23:17-77
 	android:name
-		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:22:27-74
+		ADDED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml:23:27-74
 uses-sdk
 INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/shravan/Documents/Projects/File_TP/android/app/src/main/AndroidManifest.xml

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Send via FileTP
+Comment=Send file using FileTP server
+Exec=fltp_server %f
+Terminal=true
+Type=Application
+Categories=Network;FileTransfer;
+MimeType=application/octet-stream;

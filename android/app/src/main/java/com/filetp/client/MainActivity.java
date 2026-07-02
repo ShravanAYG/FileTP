@@ -12,6 +12,10 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import android.Manifest;
+import android.content.pm.PackageManager;
+import android.os.Environment;
+import android.media.MediaScannerConnection;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -42,6 +46,10 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        if (checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{Manifest.permission.WRITE_EXTERNAL_STORAGE}, 2);
+        }
 
         statusText = findViewById(R.id.status_text);
         logText = findViewById(R.id.log_text);
@@ -172,11 +180,20 @@ public class MainActivity extends Activity {
         appendLog("Connecting to receive file...");
 
         new Thread(() -> {
-            String saveDir = getExternalFilesDir(null).getAbsolutePath();
+            String saveDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS).getAbsolutePath();
             String result = receiveFile(saveDir);
             appendLog(result);
             setStatus(result);
             appendLog("Saved to: " + saveDir);
+            
+            // If successfully received, scan the file so it appears in the Gallery/Downloads app immediately
+            if (result != null && result.startsWith("File received: ")) {
+                String filename = result.substring("File received: ".length());
+                File savedFile = new File(saveDir, filename);
+                MediaScannerConnection.scanFile(MainActivity.this, 
+                        new String[]{savedFile.getAbsolutePath()}, null, null);
+            }
+            
             setButtonsEnabled(true);
         }).start();
     }

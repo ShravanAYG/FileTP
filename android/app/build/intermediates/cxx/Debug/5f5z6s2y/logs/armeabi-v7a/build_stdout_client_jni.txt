@@ -1,0 +1,6 @@
+ninja: Entering directory `/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a'
+[1/5] Building C object CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/net_utils.c.o
+[2/5] Building C object CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/file_transfer.c.o
+[3/5] Building C object CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/client_lib.c.o
+[4/5] Building C object CMakeFiles/client_jni.dir/client_jni.c.o
+[5/5] Linking C shared library /home/shravan/Documents/Projects/File_TP/android/app/build/intermediates/cxx/Debug/5f5z6s2y/obj/armeabi-v7a/libclient_jni.so

@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+id btn_discover
+id btn_receive
+id btn_send
+id log_scroll
+id log_text
+id status_text
+layout activity_main
+string app_name
+style Theme.FileTP
+xml network_security_config

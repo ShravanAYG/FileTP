@@ -1,0 +1,2 @@
+ninja: Entering directory `/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/arm64-v8a'
+ninja: no work to do.

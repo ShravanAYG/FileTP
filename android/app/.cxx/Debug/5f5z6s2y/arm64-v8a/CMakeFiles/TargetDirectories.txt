@@ -1,0 +1,3 @@
+/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/arm64-v8a/CMakeFiles/client_jni.dir
+/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/arm64-v8a/CMakeFiles/rebuild_cache.dir

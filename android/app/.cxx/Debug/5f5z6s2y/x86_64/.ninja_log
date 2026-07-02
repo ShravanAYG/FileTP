@@ -1,0 +1,6 @@
+# ninja log v5
+0	79	1783014024673616022	CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/net_utils.c.o	aece559cdfc6d560
+0	80	1783014024705168520	CMakeFiles/client_jni.dir/client_jni.c.o	9d638059a0ae0c82
+0	81	1783014024703616383	CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/file_transfer.c.o	defee30eadd5bf85
+1	94	1783014024716949878	CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/client_lib.c.o	3568f9ca6bcce0b2
+94	135	1783014024757222147	/home/shravan/Documents/Projects/File_TP/android/app/build/intermediates/cxx/Debug/5f5z6s2y/obj/x86_64/libclient_jni.so	839b963f3c0e232f

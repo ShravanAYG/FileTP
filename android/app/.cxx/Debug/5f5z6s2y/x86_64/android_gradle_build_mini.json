@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/shravan/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/shravan/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "client_jni::@6890427a1f51a3e7e1df": {
+      "artifactName": "client_jni",
+      "abi": "x86_64",
+      "output": "/home/shravan/Documents/Projects/File_TP/android/app/build/intermediates/cxx/Debug/5f5z6s2y/obj/x86_64/libclient_jni.so",
+      "runtimeFiles": []
+    }
+  }
+}

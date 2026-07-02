@@ -1,0 +1,32 @@
+CC = gcc
+CFLAGS = -Wall -Wextra -Werror -O2
+LDFLAGS = -lpthread
+
+SRCDIR = src
+BUILDDIR = build
+
+LIB_SRCS = $(SRCDIR)/net_utils.c $(SRCDIR)/file_transfer.c $(SRCDIR)/client_lib.c $(SRCDIR)/server_lib.c
+LIB_OBJS = $(BUILDDIR)/net_utils.o $(BUILDDIR)/file_transfer.o $(BUILDDIR)/client_lib.o $(BUILDDIR)/server_lib.o
+LIB = $(BUILDDIR)/libfiletransfer.a
+
+all: server client
+
+$(BUILDDIR):
+	mkdir -p $(BUILDDIR)
+
+$(BUILDDIR)/%.o: $(SRCDIR)/%.c | $(BUILDDIR)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(LIB): $(LIB_OBJS)
+	ar rcs $@ $^
+
+server: $(BUILDDIR)/server.o $(LIB)
+	$(CC) $(CFLAGS) $< -L$(BUILDDIR) -lfiletransfer $(LDFLAGS) -o $@
+
+client: $(BUILDDIR)/client.o $(LIB)
+	$(CC) $(CFLAGS) $< -L$(BUILDDIR) -lfiletransfer $(LDFLAGS) -o $@
+
+clean:
+	rm -rf $(BUILDDIR) server client
+
+.PHONY: all clean

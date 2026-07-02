@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.filetp.client.app-debug-27:/layout_activity_main.xml.flat",
+        "source": "com.filetp.client.app-main-29:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.filetp.client.app-debug-27:/xml_network_security_config.xml.flat",
+        "source": "com.filetp.client.app-main-29:/xml/network_security_config.xml"
+    }
+]

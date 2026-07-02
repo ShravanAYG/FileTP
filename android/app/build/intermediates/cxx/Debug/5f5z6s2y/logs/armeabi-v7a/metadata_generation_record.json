@@ -1,0 +1,62 @@
+[
+{
+  "message": "Start JSON generation. Platform version: 24 min SDK version: armeabi-v7a",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "rebuilding JSON /home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a/android_gradle_build.json due to:",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "- no fingerprint file, will remove stale configuration folder",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "removing stale contents from \u0027/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a\u0027",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "created folder \u0027/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a\u0027",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "executing cmake /home/shravan/Android/Sdk/cmake/3.22.1/bin/cmake \\\n  -H/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d24 \\\n  -DANDROID_PLATFORM\u003dandroid-24 \\\n  -DANDROID_ABI\u003darmeabi-v7a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darmeabi-v7a \\\n  -DANDROID_NDK\u003d/home/shravan/Android/Sdk/ndk/28.2.13676358 \\\n  -DCMAKE_ANDROID_NDK\u003d/home/shravan/Android/Sdk/ndk/28.2.13676358 \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/home/shravan/Android/Sdk/ndk/28.2.13676358/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/home/shravan/Android/Sdk/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/home/shravan/Documents/Projects/File_TP/android/app/build/intermediates/cxx/Debug/5f5z6s2y/obj/armeabi-v7a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/home/shravan/Documents/Projects/File_TP/android/app/build/intermediates/cxx/Debug/5f5z6s2y/obj/armeabi-v7a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -B/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a \\\n  -GNinja\n",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "/home/shravan/Android/Sdk/cmake/3.22.1/bin/cmake \\\n  -H/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d24 \\\n  -DANDROID_PLATFORM\u003dandroid-24 \\\n  -DANDROID_ABI\u003darmeabi-v7a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darmeabi-v7a \\\n  -DANDROID_NDK\u003d/home/shravan/Android/Sdk/ndk/28.2.13676358 \\\n  -DCMAKE_ANDROID_NDK\u003d/home/shravan/Android/Sdk/ndk/28.2.13676358 \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/home/shravan/Android/Sdk/ndk/28.2.13676358/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/home/shravan/Android/Sdk/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/home/shravan/Documents/Projects/File_TP/android/app/build/intermediates/cxx/Debug/5f5z6s2y/obj/armeabi-v7a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/home/shravan/Documents/Projects/File_TP/android/app/build/intermediates/cxx/Debug/5f5z6s2y/obj/armeabi-v7a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -B/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a \\\n  -GNinja\n",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "Received process result: 0",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "Exiting generation of /home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a/compile_commands.json.bin normally",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "done executing cmake",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "hard linked /home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a/compile_commands.json to /home/shravan/Documents/Projects/File_TP/android/app/.cxx/tools/debug/armeabi-v7a/compile_commands.json",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+},
+{
+  "message": "JSON generation completed without problems",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/CMakeLists.txt",
+  "tag": "debug|armeabi-v7a"
+}
+]

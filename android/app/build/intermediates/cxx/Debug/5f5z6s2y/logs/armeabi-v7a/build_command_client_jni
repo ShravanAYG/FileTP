@@ -1,0 +1,4 @@
+/home/shravan/Android/Sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a \
+  client_jni

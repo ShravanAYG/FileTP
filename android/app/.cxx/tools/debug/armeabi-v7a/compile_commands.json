@@ -1,0 +1,22 @@
+[
+{
+  "directory": "/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a",
+  "command": "/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dclient_jni_EXPORTS -I/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/../../../../../src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/client_jni.dir/client_jni.c.o -c /home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/client_jni.c",
+  "file": "/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/client_jni.c"
+},
+{
+  "directory": "/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a",
+  "command": "/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dclient_jni_EXPORTS -I/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/../../../../../src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/net_utils.c.o -c /home/shravan/Documents/Projects/File_TP/src/net_utils.c",
+  "file": "/home/shravan/Documents/Projects/File_TP/src/net_utils.c"
+},
+{
+  "directory": "/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a",
+  "command": "/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dclient_jni_EXPORTS -I/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/../../../../../src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/file_transfer.c.o -c /home/shravan/Documents/Projects/File_TP/src/file_transfer.c",
+  "file": "/home/shravan/Documents/Projects/File_TP/src/file_transfer.c"
+},
+{
+  "directory": "/home/shravan/Documents/Projects/File_TP/android/app/.cxx/Debug/5f5z6s2y/armeabi-v7a",
+  "command": "/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/home/shravan/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dclient_jni_EXPORTS -I/home/shravan/Documents/Projects/File_TP/android/app/src/main/jni/../../../../../src -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/client_jni.dir/home/shravan/Documents/Projects/File_TP/src/client_lib.c.o -c /home/shravan/Documents/Projects/File_TP/src/client_lib.c",
+  "file": "/home/shravan/Documents/Projects/File_TP/src/client_lib.c"
+}
+]
